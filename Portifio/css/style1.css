@@ -1,9 +1,11 @@
+
 [data-theme="light"] nav a {
     color: #314d68;
 }
 
 [data-theme="light"] .hero > nav {
-    background: rgba(114, 109, 180, 0.97);
+    background: rgba(235, 245, 255, 0.92);
+    border-color: rgba(0, 180, 255, 0.25);
 }
 
 nav {
@@ -13,7 +15,7 @@ nav {
 
 nav a {
     position: relative;
-    color: rgb(45, 45, 104);
+    color: #dbeafe;
     text-decoration: none;
     font-size: 14px;
     font-weight: 500;
@@ -27,15 +29,16 @@ nav a::after {
     bottom: -8px;
     width: 0;
     height: 4px;
-    background: var(--cyan);
+    background: linear-gradient(90deg, #00d4ff, #6366f1, #a855f7);
+    border-radius: 10px;
     transform: translateX(-50%);
     transition: var(--transition);
-    box-shadow: 0 0 10px var(--cyan);
+    box-shadow: 0 0 12px rgba(0, 212, 255, 0.7);
 }
 
 nav a:hover,
 nav a.active {
-    color: var(--cyan);
+    color: #00d4ff;
 }
 
 nav a:hover::after,
@@ -50,11 +53,20 @@ nav a.active::after {
     z-index: 988;
     width: min(82%, 800px);
     justify-content: space-around;
-    padding: 14px 22px;
-    border: 1px solid var(--border);
+    padding: 20px 22px;
+    border: 1px solid rgba(0, 212, 255, 0.25);
     border-radius: 35px;
-    background: rgba(115, 113, 147, 0.84);
-    backdrop-filter: blur(12px);
+    background: linear-gradient(
+        135deg,
+        rgba(15, 35, 75, 0.92),
+        rgba(55, 35, 100, 0.90),
+        rgba(10, 65, 100, 0.92)
+    );
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.25),
+        0 0 20px rgba(0, 212, 255, 0.08);
     transform: translateX(-50%);
 }
 
@@ -67,7 +79,7 @@ nav a.active::after {
 @media (max-width: 750px) {
     .hero > nav {
         top: auto;
-        bottom: 12px;
+        bottom: 25px;
         width: calc(100% - 20px);
         padding: 10px 4px;
         justify-content: space-around;
@@ -76,6 +88,7 @@ nav a.active::after {
 
     .hero > nav a {
         flex: 1;
+        padding: 10px 0;
         font-size: clamp(10px, 2.7vw, 12px);
         text-align: center;
         white-space: nowrap;
