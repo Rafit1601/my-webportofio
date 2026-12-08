@@ -1,0 +1,83 @@
+[data-theme="light"] nav a {
+    color: #314d68;
+}
+
+[data-theme="light"] .hero > nav {
+    background: rgba(114, 109, 180, 0.97);
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    position: relative;
+    color: rgb(45, 45, 104);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -8px;
+    width: 0;
+    height: 4px;
+    background: var(--cyan);
+    transform: translateX(-50%);
+    transition: var(--transition);
+    box-shadow: 0 0 10px var(--cyan);
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--cyan);
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+.hero > nav {
+    position: fixed;
+    bottom: 18px;
+    left: 50%;
+    z-index: 988;
+    width: min(82%, 800px);
+    justify-content: space-around;
+    padding: 14px 22px;
+    border: 1px solid var(--border);
+    border-radius: 35px;
+    background: rgba(115, 113, 147, 0.84);
+    backdrop-filter: blur(12px);
+    transform: translateX(-50%);
+}
+
+@media (max-width: 950px) {
+    nav {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 750px) {
+    .hero > nav {
+        top: auto;
+        bottom: 12px;
+        width: calc(100% - 20px);
+        padding: 10px 4px;
+        justify-content: space-around;
+        gap: 0;
+    }
+
+    .hero > nav a {
+        flex: 1;
+        font-size: clamp(10px, 2.7vw, 12px);
+        text-align: center;
+        white-space: nowrap;
+    }
+}

@@ -54,7 +54,7 @@
     background:
         radial-gradient(
             circle at 10% 20%,
-            rgba(29,53,87,.08),
+            rgba(6, 106, 246, 0.08),
             transparent 30%
         ),
 
@@ -67,7 +67,7 @@
         linear-gradient(
             135deg,
             #f6f5f3,
-            #efe9df,
+            #06b5d4e0,
             #e5ddd1,
             #f3f1ee
         );
@@ -81,21 +81,15 @@
 
 [data-theme="light"] header {
 
-    background: rgba(248, 245, 240, 0.82);
+    background: rgba(147, 156, 224, 0.879);
 
-    border-bottom: 1px solid rgba(31,45,61,.08);
+    border-bottom: 1px solid rgba(49, 71, 96, 0.231);
 }
 
 
 [data-theme="light"] .logo {
 
     color: #1f2d3d;
-}
-
-
-[data-theme="light"] nav a {
-
-    color: #314d68;
 }
 
 
@@ -184,12 +178,6 @@
 }
 
 
-[data-theme="light"] nav.show {
-
-    background: rgba(244, 240, 233, 0.97);
-}
-
-
 * {
     margin: 0;
     padding: 0;
@@ -273,7 +261,7 @@ body {
     background:
         linear-gradient(
             #dda604,
-            #00f7ff
+            #0055ff
         );
 
     border-radius: 20px;
@@ -365,55 +353,6 @@ header {
 .logo:hover {
 
     transform: scale(1.05);
-}
-
-
-/* =========================================================
-   NAVIGATION
-========================================================= */
-
-nav {
-    display: flex;
-    gap: 35px;
-}
-
-nav a {
-    position: relative;
-    color: rgba(170, 169, 215, 0.895);
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
-    transition: var(--transition);
-}
-
-nav a::after {
-    content: "";
-    position: absolute;
-    left: 50%;
-    bottom: -8px;
-    width: 0;
-    height: 2px;
-    background: var(--cyan);
-    transform:
-        translateX(-50%);
-
-    transition: var(--transition);
-
-    box-shadow:
-        0 0 10px var(--cyan);
-}
-
-
-nav a:hover,
-nav a.active {
-
-    color: var(--cyan);
-}
-
-
-nav a:hover::after,
-nav a.active::after {
-    width: 100%;
 }
 
 
@@ -574,7 +513,6 @@ nav a.active::after {
 
     gap: 70px;
 }
-
 
 .hero-content {
 
@@ -862,9 +800,7 @@ nav a.active::after {
 .social {
 
     display: flex;
-
     gap: 13px;
-
     margin-top: 30px;
 }
 
@@ -895,16 +831,13 @@ nav a.active::after {
 .social a:hover {
 
     color: #06131f;
-
     background:
         var(--primary);
-
     transform:
         translateY(-7px)
         rotate(8deg);
-
     box-shadow:
-        0 0 25px rgba(0,171,240,.5);
+        0 0 25px rgba(0,85,255,.5);
 }
 
 
@@ -977,7 +910,7 @@ nav a.active::after {
     border-radius: 60%;
     padding: 7px;
     border:3px solid var(--primary);
-    box-shadow:0 0 30px rgba(240, 60, 0, 0.5),0 0 90px rgba(0,171,240,.2);
+    box-shadow:0 0 30px rgba(240, 60, 0, 0.5),0 0 90px rgba(0,85,255,.2);
     animation:floating 5s ease-in-out infinite;
 }
 @keyframes floating {
@@ -1122,14 +1055,12 @@ nav a.active::after {
 /* =========================================================
    ABOUT
 ========================================================= */
-
 .about-container {
     display: grid;
     grid-template-columns: .8fr 1.2fr;
     gap: 70px;
     align-items: center;
 }
-
 
 .about-image img {
 
@@ -1158,7 +1089,6 @@ nav a.active::after {
     margin-bottom: 15px;
 }
 
-
 /* =========================================================
    INFO
 ========================================================= */
@@ -1166,38 +1096,26 @@ nav a.active::after {
 .info-grid {
 
     display: grid;
-
     grid-template-columns:
         repeat(2,1fr);
-
     gap: 15px;
-
     margin-top: 25px;
 }
-
 
 .info-box {
 
     display: flex;
-
     align-items: center;
-
     gap: 15px;
-
     padding: 17px;
-
     border:
         1px solid var(--border);
-
     border-radius: 15px;
-
     background:
         var(--card);
-
     transition:
         var(--transition);
 }
-
 
 .info-box:hover {
 
@@ -1205,10 +1123,10 @@ nav a.active::after {
         translateY(-5px);
 
     border-color:
-        rgba(0,171,240,.4);
+        rgba(0,85,255,.4);
 
     background:
-        rgba(0,171,240,.05);
+        rgba(0,85,255,.05);
 }
 
 
@@ -1312,7 +1230,7 @@ nav a.active::after {
         var(--primary);
 
     box-shadow:
-        0 0 20px rgba(0,171,240,.3);
+        0 0 20px rgba(0,85,255,.3);
 }
 
 
@@ -1342,7 +1260,7 @@ nav a.active::after {
         translateX(8px);
 
     border-color:
-        rgba(0,171,240,.4);
+        rgba(0,85,255,.4);
 }
 
 
@@ -1417,7 +1335,7 @@ nav a.active::after {
         translateY(-8px);
 
     border-color:
-        rgba(0,171,240,.4);
+        rgba(0,85,255,.4);
 
     box-shadow:
         0 25px 60px rgba(0,0,0,.25);
@@ -1968,14 +1886,9 @@ nav a.active::after {
 ========================================================= */
 
 .contact-container {
-
     display: grid;
-
-    grid-template-columns:
-        .8fr 1.2fr;
-
+    grid-template-columns: .8fr 1.2fr;
     gap: 50px;
-
     align-items: start;
 }
 
@@ -2029,10 +1942,10 @@ nav a.active::after {
         var(--primary);
 
     background:
-        rgba(0,171,240,.08);
+        rgba(0,85,255,.08);
 
     border:
-        1px solid rgba(0,171,240,.15);
+        1px solid rgba(0,85,255,.15);
 }
 
 
@@ -2128,26 +2041,19 @@ nav a.active::after {
         #718594;
 }
 
-
 .contact-form input:focus,
 .contact-form textarea:focus {
-
     border-color:
         var(--primary);
-
     background:
-        rgba(0,171,240,.04);
-
+        rgba(0,85,255,.04);
     box-shadow:
-        0 0 20px rgba(0,171,240,.1);
+        0 0 20px rgba(0,85,255,.1);
 }
-
 
 .contact-form button {
-
     border: none;
 }
-
 
 /* =========================================================
    FOOTER
@@ -2400,27 +2306,16 @@ footer p {
 @media(max-width:950px) {
 
     header {
-        padding:
-            17px 6%;
+        padding: 17px 6%;
     }
-
-
-    nav {
-        gap: 20px;
-    }
-
 
     .hero {
 
-        padding:
-            130px 6% 70px;
-
+        padding: 130px 6% 70px;
         gap: 40px;
     }
 
-
     .hero-image > img {
-
         width: 280px;
         height: 280px;
     }
@@ -2456,22 +2351,6 @@ footer p {
 
 @media(max-width:750px) {
 
-    /* Mobile button animations */
-    .menu-btn {
-
-        display: block;
-
-        transition: all .3s ease;
-    }
-
-    .menu-btn:active {
-
-        background: rgba(255,255,255,.1);
-
-        transform: scale(1.05);
-        animation: tapPulse 0.3s ease-out;
-    }
-
     /* Disable hover animations on mobile, use active instead */
     .btn:active {
         transform: translateY(-3px);
@@ -2480,123 +2359,6 @@ footer p {
     .social a:active {
         animation: tapPulse 0.3s ease-out;
         transform: translateY(-3px) rotate(8deg);
-    }
-
-
-    nav {
-
-        position: absolute;
-        top: 75px;
-        left: 6%;
-        width: 88%;
-        padding: 20px;
-        display: none;
-        flex-direction: column;
-        gap: 20px;
-        text-align: center;
-        border:
-            1px solid var(--border);
-        border-radius: 18px;
-        background:
-            rgba(6,19,31,.95);
-        backdrop-filter:
-            blur(20px);
-
-        opacity: 0;
-
-        transform: translateY(-20px);
-
-        pointer-events: none;
-
-        transition: all .3s ease;
-    }
-
-
-    nav.show {
-
-        display: flex;
-
-        opacity: 1;
-
-        transform: translateY(0);
-
-        pointer-events: auto;
-
-        animation:
-            menuAnimation .3s ease;
-    }
-
-    nav a {
-
-        transition: all .3s ease;
-
-        opacity: 0;
-
-        transform: translateX(-20px);
-    }
-
-    nav.show a {
-
-        opacity: 1;
-
-        transform: translateX(0);
-    }
-
-    nav.show a:nth-child(1) {
-        animation: linkSlide .3s ease .05s forwards;
-    }
-
-    nav.show a:nth-child(2) {
-        animation: linkSlide .3s ease .1s forwards;
-    }
-
-    nav.show a:nth-child(3) {
-        animation: linkSlide .3s ease .15s forwards;
-    }
-
-    nav.show a:nth-child(4) {
-        animation: linkSlide .3s ease .2s forwards;
-    }
-
-    nav.show a:nth-child(5) {
-        animation: linkSlide .3s ease .25s forwards;
-    }
-
-
-    @keyframes menuAnimation {
-
-        from {
-            opacity: 0;
-            transform: translateY(-20px);
-
-        }
-
-        to {
-
-            opacity: 1;
-            transform:
-                translateY(0);
-
-        }
-    }
-
-    @keyframes linkSlide {
-
-        from {
-
-            opacity: 0;
-
-            transform: translateX(-20px);
-
-        }
-
-        to {
-
-            opacity: 1;
-
-            transform: translateX(0);
-
-        }
     }
 
 

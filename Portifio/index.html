@@ -14,6 +14,7 @@
     />
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style1.css" />
     <!-- Font Awesome -->
     <link
       rel="stylesheet"
@@ -24,13 +25,6 @@
     <!-- ===================================================== NAVBAR ===================================================== -->
     <header>
       <a href="#home" class="logo"> VUN <span>DARA</span> </a>
-      <nav id="navbar">
-        <a href="#home" data-en="Home" data-km="ទំព័រដើម">Home</a>
-        <a href="#about" data-en="About" data-km="អំពីខ្ញុំ">About</a>
-        <a href="#education" data-en="Education" data-km="ការសិក្សា">Education</a>
-        <a href="#skills" data-en="Skills" data-km="ជំនាញ">Skills</a>
-        <a href="#contact" data-en="Contact" data-km="ទំនាក់ទំនង">Contact</a>
-      </nav>
       <div class="header-actions">
         <!-- THEME TOGGLE -->
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark / light theme" type="button">
@@ -40,9 +34,6 @@
         <button class="lang-toggle" id="langToggle" aria-label="Switch language" type="button">
           <i class="fa-solid fa-language"></i>
           <span id="langToggleLabel">ខ្មែរ</span>
-        </button>
-        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
-          <i class="fa-solid fa-bars"></i>
         </button>
       </div>
     </header>
@@ -124,6 +115,13 @@
           <div><strong>2024</strong> <small data-en="University" data-km="សាកលវិទ្យាល័យ">University</small></div>
         </div>
       </div>
+      <nav id="navbar">
+        <a href="#home" data-en="Home" data-km="ទំព័រដើម">Home</a>
+        <a href="#about" data-en="About" data-km="អំពីខ្ញុំ">About</a>
+        <a href="#education" data-en="Education" data-km="ការសិក្សា">Education</a>
+        <a href="#skills" data-en="Skills" data-km="ជំនាញ">Skills</a>
+        <a href="#contact" data-en="Contact" data-km="ទំនាក់ទំនង">Contact</a>
+      </nav>
     </section>
     <!-- ===================================================== ABOUT ===================================================== -->
     <section class="section about" id="about">
@@ -440,32 +438,6 @@
     </footer>
     <!-- ===================================================== JAVASCRIPT ===================================================== -->
     <script>
-      // ============== MOBILE MENU TOGGLE ==============
-      const menuBtn = document.getElementById("menuBtn");
-      const navbar = document.getElementById("navbar");
-      
-      menuBtn.addEventListener("click", function () {
-        navbar.classList.toggle("show");
-        const icon = menuBtn.querySelector("i");
-        if (navbar.classList.contains("show")) {
-          icon.classList.remove("fa-bars");
-          icon.classList.add("fa-xmark");
-        } else {
-          icon.classList.remove("fa-xmark");
-          icon.classList.add("fa-bars");
-        }
-      });
-
-      // Close mobile menu when clicking a link
-      document.querySelectorAll('#navbar a').forEach(link => {
-        link.addEventListener('click', function () {
-          navbar.classList.remove('show');
-          const icon = menuBtn.querySelector('i');
-          icon.classList.remove('fa-xmark');
-          icon.classList.add('fa-bars');
-        });
-      });
-
       // ============== ACTIVE NAVIGATION LINK ==============
       const sections = document.querySelectorAll('section[id]');
       const navLinks = document.querySelectorAll('#navbar a');
